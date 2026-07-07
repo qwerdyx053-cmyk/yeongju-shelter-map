@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <title>영주시 대피소 지도</title>
+    <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" />
+    <style>
+        body { margin: 0; display: flex; font-family: 'Pretendard', sans-serif; }
+        #sidebar { width: 350px; height: 100vh; background: #fff; border-right: 1px solid #ddd; display: flex; flex-direction: column; }
+        .header { padding: 20px; background: #2c3e50; color: white; text-align: center; }
+        #search-box { width: 85%; margin: 10px auto; padding: 10px; border: 1px solid #ccc; border-radius: 5px; }
+        #shelter-list { flex: 1; overflow-y: auto; padding: 10px; }
+        .shelter-item { padding: 15px; border-bottom: 1px solid #eee; cursor: pointer; border-radius: 8px; margin-bottom: 5px; background: #f9f9f9; }
+        .shelter-item:hover { background: #e1f5fe; }
+        #map { flex: 1; height: 100vh; }
+    </style>
+</head>
+<body>
+    <div id="sidebar">
+        <div class="header"><h2>영주시 대피시설</h2></div>
+        <input type="text" id="search-box" placeholder="대피소 이름을 검색하세요...">
+        <div id="shelter-list"></div>
+    </div>
+    <div id="map"></div>
+    <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+    <script src="map.js"></script>
+</body>
+</html>
